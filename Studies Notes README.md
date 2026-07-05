@@ -711,10 +711,24 @@ Thus, this condition is half exterior and half interior.
 Although the pulse may be deep and tight, it should not be diagnosed as a Shaoyin disease. The reason is that Shaoyin disorders do not present with sweating. Since there is head sweating, it is evident that this is not a Shaoyin pattern.
 Xiaochaihu Decoction (Minor Bupleurum Decoction) may be administered.
 If the condition does not resolve completely, recovery will occur after the passage of stool.
-第一百四十九条 伤寒五六日
-
-
-
+第一百四十九条 伤寒五六日，偶尔发热者，柴胡汤证具，而以他药下之，柴胡证仍在者，复与柴胡汤。此虽已下之，不为逆，必蒸蒸而振，却发热汗出而解。若心下满而硬痛者，此为结胸也，大陷胸汤主之。但满而不痛者，此为痞，柴胡不中与之，宜半夏泻心汤。
+Article 149 In cold damage disease, after five or six days, if the patient has intermittent fever and fully meets the indications for Xiaochaihu Decoction (Minor Bupleurum Decoction), but is mistakenly treated with purgative therapy, yet the Xiaochaihu pattern still remains, then Xiaochaihu Decoction should be administered again.
+Although purgation has already been performed, this is not considered an improper treatment in this circumstance. The patient will subsequently develop steaming fever accompanied by shivering, after which fever and sweating will occur, leading to recovery.
+However, if there is fullness below the heart (epigastrium) accompanied by hardness and pain, this indicates Chest Bind (Jie Xiong), for which Da Xianxiong Decoction (Major Chest-Bind Decoction) is indicated.
+If there is fullness without pain, this is Pi (focal distention or epigastric fullness syndrome). In this case, Xiaochaihu Decoction should not be used; instead, Banxia Xiexin Decoction (Pinellia Decoction to Drain the Epigastrium) is indicated.
+半夏泻心汤方
+半夏半升（洗） 黄芩 干姜 人参 甘草（炙） 各三两 黄连一两 大枣十二枚（擘）
+上七味，以水一斗，煮取六升，去滓，再煎取三升，温服一升。
+Banxia Xiexin Decoction
+(Pinellia Decoction to Drain Epigastric Fullness)
+Banxia (Pinelliae Rhizoma Preparatum), ½ sheng, washed ≈ 100 mL by volume (approximately 30–40 g dried, depending on processing)
+Huangqin (Scutellariae Radix) — 3 liang ≈ 45–48 g
+Ganjiang (Dried Ginger) — 3 liang ≈ 45–48 g
+Renshen (Ginseng Root) — 3 liang ≈ 45–48 g
+Gancao (Honey-fried Licorice Root) — 3 liang ≈ 45–48 g
+Huanglian (Coptidis Rhizoma) — 1 liang ≈ 15–16 g
+Dazao (Jujube Fruit) — 12 fruits, split ≈ 30–40 g
+The seven ingredients are decocted with 1 dou of water (approximately 2,000 mL) until reduced to 6 sheng (approximately 1,200 mL). After removing the dregs, decoct the liquid a second time until it is reduced to 3 sheng (approximately 600 mL). Administer 1 sheng (approximately 200 mL) warm per dose.
 
 
 
