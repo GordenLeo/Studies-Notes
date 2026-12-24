@@ -729,7 +729,9 @@ Gancao (Honey-fried Licorice Root) — 3 liang ≈ 45–48 g
 Huanglian (Coptidis Rhizoma) — 1 liang ≈ 15–16 g
 Dazao (Jujube Fruit) — 12 fruits, split ≈ 30–40 g
 The seven ingredients are decocted with 1 dou of water (approximately 2,000 mL) until reduced to 6 sheng (approximately 1,200 mL). After removing the dregs, decoct the liquid a second time until it is reduced to 3 sheng (approximately 600 mL). Administer 1 sheng (approximately 200 mL) warm per dose.
-
+第一百五十条 太阳少阳并病，而反下之，成结胸，心下鞕，下利不止，水浆不下，其人心烦。
+第一百五十一条 脉浮而紧，而复下之，紧反入里，则作痞，按之自濡，则气痞而。
+第一百五十二条 
 
 
 
